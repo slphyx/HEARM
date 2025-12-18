@@ -1,0 +1,10 @@
+_site/
+.cache/
+__pycache__/
+*.Rproj
+.Rhistory
+.RData
+.Rproj.user/
+venv/
+env/
+/.venv/

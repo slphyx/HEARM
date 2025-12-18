@@ -1,0 +1,13 @@
+---
+title: "Home"
+format: html
+---
+
+# HEARM
+
+Welcome — this repository includes a minimal Quarto website scaffold so you can preview, build, and publish a static site via GitHub Pages.
+
+- Edit `index.qmd` and `about.qmd` to start.
+- Push to `main` and the GitHub Action will build and publish the site to the `gh-pages` branch.
+
+Learn more and customize styles in `_quarto.yml`.

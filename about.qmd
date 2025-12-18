@@ -1,0 +1,8 @@
+---
+title: "About"
+format: html
+---
+
+# About HEARM
+
+This is an example About page for the Quarto scaffold. Replace this text with project details, contact info, or other pages.
