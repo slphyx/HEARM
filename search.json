@@ -1,0 +1,16 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
+    "section": "",
+    "text": "HEARM\nWelcome — this repository includes a minimal Quarto website scaffold so you can preview, build, and publish a static site via GitHub Pages.\n\nEdit index.qmd and about.qmd to start.\nPush to main and the GitHub Action will build and publish the site to the gh-pages branch.\n\nLearn more and customize styles in _quarto.yml."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About HEARM\nThis is an example About page for the Quarto scaffold. Replace this text with project details, contact info, or other pages."
+  }
+]
