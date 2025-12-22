@@ -1,0 +1,12 @@
+---
+title: "Introduction"
+---
+
+# Introduction
+
+Welcome to the course. This chapter contains introductory items.
+
+## Lessons
+
+- [Course goals](01-goals.qmd)
+- [Outline](02-outline.qmd)

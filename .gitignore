@@ -1,4 +1,6 @@
 _site/
+.book/
+_book/
 .cache/
 __pycache__/
 *.Rproj
@@ -8,3 +10,6 @@ __pycache__/
 venv/
 env/
 /.venv/
+
+/.quarto/
+**/*.quarto_ipynb

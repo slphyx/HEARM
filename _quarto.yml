@@ -1,13 +1,15 @@
 project:
-  type: website
-website:
-  title: "HEARM"
-  navbar:
-    right:
-      - text: "About"
-        href: about.qmd
+  type: book
+book:
+  title: "HEARM — Teaching"
+  chapters:
+    - index.qmd
+    - chapters/01-introduction/index.qmd
+    - chapters/02-concepts/index.qmd
 site-url: "https://slphyx.github.io/HEARM/"
 format:
   html:
     code-fold: true
     toc: true
+    css: styles/site.css
+    theme: cosmo
