@@ -1,0 +1,11 @@
+:root{
+  --sidebar-width: 260px;
+}
+
+@media (min-width: 992px){
+  .quarto-book .quarto-sidebar { width: var(--sidebar-width); }
+}
+
+.quarto-sidebar .nav > li > a { color: #0b5; }
+
+.quarto-body { max-width: 900px; }

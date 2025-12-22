@@ -2,15 +2,41 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Home",
+    "title": "HEARM — Teaching",
     "section": "",
-    "text": "HEARM\nWelcome — this repository includes a minimal Quarto website scaffold so you can preview, build, and publish a static site via GitHub Pages.\n\nEdit index.qmd and about.qmd to start.\nPush to main and the GitHub Action will build and publish the site to the gh-pages branch.\n\nLearn more and customize styles in _quarto.yml."
+    "text": "1 HEARM\nWelcome — this repository includes a minimal Quarto website scaffold so you can preview, build, and publish a static site via GitHub Pages.\n\nEdit index.qmd and about.qmd to start.\nPush to main and the GitHub Action will build and publish the site to the gh-pages branch.\n\nLearn more and customize styles in _quarto.yml.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Home</span>"
+    ]
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "chapters/01-introduction/index.html",
+    "href": "chapters/01-introduction/index.html",
+    "title": "2  Introduction",
     "section": "",
-    "text": "About HEARM\nThis is an example About page for the Quarto scaffold. Replace this text with project details, contact info, or other pages."
+    "text": "3 Introduction\nWelcome to the course. This chapter contains introductory items.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-introduction/index.html#lessons",
+    "href": "chapters/01-introduction/index.html#lessons",
+    "title": "2  Introduction",
+    "section": "3.1 Lessons",
+    "text": "3.1 Lessons\n\nCourse goals\nOutline",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-concepts/index.html",
+    "href": "chapters/02-concepts/index.html",
+    "title": "3  Key Concepts",
+    "section": "",
+    "text": "4 Key Concepts\nThis chapter introduces core concepts and items.\n\nTopic 1\nTopic 2",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Key Concepts</span>"
+    ]
   }
 ]
